@@ -9,3 +9,21 @@ I took screenshots of what happened:
 
 
 ![](https://github.com/ethanmogreg/marblemayhem/blob/main/172379-part2.jpeg)
+
+That's really the only thing in particular that gave me trouble, and I was stuck on it for days.
+
+
+Here ars some screenshots from the actual game:
+
+![](https://github.com/ethanmogreg/marblemayhem/blob/main/NyoGbK.png)
+
+![](https://github.com/ethanmogreg/marblemayhem/blob/main/LvGK16.png)
+
+![](https://github.com/ethanmogreg/marblemayhem/blob/main/7ZbIcK.png)
+
+![](https://github.com/ethanmogreg/marblemayhem/blob/main/AEETMT.png)
+
+![](https://github.com/ethanmogreg/marblemayhem/blob/main/tTjixS.png)
+
+
+Something to note is that the pendalum and moving walls obstacles were assets taken from the Unity Asset Store, so I did not script those. I linked it in the game design document. The clock is also an asset taken from the store, though it's a model and I scripted it to add time to the timer. I also used code from the Create With Code Week 4 for the final boss fight. Everything else I scripted. The music I chose were royalty free versions of Frédéric Chopin compositions. I took game textures from www.gametextures.com . 
